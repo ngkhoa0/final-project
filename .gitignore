@@ -1,0 +1,9 @@
+/final_project-ejb/build/
+/final_project-war/build/
+/final_project-ejb/nbproject/private/
+/final_project-war/nbproject/private/
+/nbproject/private/
+/build/
+/dist/
+*.class
+/final_project-war/dist/
